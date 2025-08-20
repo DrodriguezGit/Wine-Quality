@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "quality-wine"
+version = "0.1.0"
+description = ""
+authors = ["David <drodriguez@triplealpha.in>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "3.12.3"
+smote = "^0.1"
+pandas = "^2.3.0"
+seaborn = "^0.13.2"
+imblearn = "^0.0"
+streamlit = "^1.46.1"
+joblib = "^1.5.1"
+xgboost = "^3.0.2"
+lightgbm = "^4.6.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
